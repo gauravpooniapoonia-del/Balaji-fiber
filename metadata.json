@@ -1,0 +1,6 @@
+{
+  "name": "Balaji Fiber",
+  "description": "FTTH broadband management portal for Balaji Enterprises with plans, GST billing, expiry reminders, complaints, and KYC documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
